@@ -41,6 +41,7 @@ inspector, saved sessions and signed installers are still to come.
 - **Try it** and tell us where it falls short: [open an issue](https://github.com/IsolateScope/flutter-devtools-rs/issues/new/choose)
 - **Contribute** code, ideas or bug reports: start with [CONTRIBUTING.md](https://github.com/IsolateScope/flutter-devtools-rs/blob/master/CONTRIBUTING.md)
 - **Report a security problem** privately through the [security policy](https://github.com/IsolateScope/flutter-devtools-rs/security/policy)
+- **Support the project** on [Ko-fi](https://ko-fi.com/nikakirkitadze): sponsorship pays for a Windows code-signing certificate, test devices and CI time, and maintenance
 
 Everyone taking part follows our [Code of Conduct](https://github.com/IsolateScope/flutter-devtools-rs/blob/master/CODE_OF_CONDUCT.md).
 
