@@ -1,6 +1,6 @@
 # .github
 
-Community health files for the [IsolateScope](https://github.com/IsolateScope) organisation.
+Community health files for the [TraceFlare](https://github.com/TraceFlareDev) organisation.
 
 `profile/README.md` is the text shown on the organisation's public profile page.
 
